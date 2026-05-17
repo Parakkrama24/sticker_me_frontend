@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import BrightButton from "./Buttons/BrightButton";
+import BrightButton from "../ui/Buttons/BrightButton";
 
 export default function Navbar() {
   return (
