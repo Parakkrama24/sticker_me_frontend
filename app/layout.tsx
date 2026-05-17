@@ -22,7 +22,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
-      <body>
+      <body className={plusJakarta.variable} suppressHydrationWarning>
         <Navbar />
         {children}
       </body>
